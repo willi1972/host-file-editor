@@ -1,0 +1,11 @@
+# Build outputs
+bin/
+obj/
+*.exe
+*.pdb
+
+# User & IDE files
+.vs/
+*.user
+*.suo
+*.log
